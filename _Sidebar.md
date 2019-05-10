@@ -1,0 +1,1 @@
+[Getting-Started](https://github.com/dtdream/JsBridge/wiki/Getting-Started)
