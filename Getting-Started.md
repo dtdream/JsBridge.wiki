@@ -2,13 +2,15 @@
 You can find additional code examples in the /example folder
 
 ## Android side
+create customWebViewClient which extends from `BridgeWebViewClient`
+
 - call a interface that is registered on the Web side
   ```java
-  webView.callHandler(JS_MENU_INTERFACE, new JSONObject().put("selectedId", item.getItemId()).toString(), null);
+  customWebViewClient.callHandler(webView, JS_MENU_INTERFACE, new JSONObject().put("selectedId", item.getItemId()).toString(), null);
   ```
 - register a interface
   ```java
-  webView.registerHandler(ANDROID_INTERFACE, new BridgeHandler() {
+  customWebViewClient.registerHandler(ANDROID_INTERFACE, new BridgeHandler() {
             @Override
             public void handler(String s, CallBackFunction callBackFunction) {
                 //...
