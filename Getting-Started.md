@@ -1,4 +1,3 @@
-# Getting Started
 You can find additional code examples in the /example folder
 
 ## Android side
